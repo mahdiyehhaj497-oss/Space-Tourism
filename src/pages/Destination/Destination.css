@@ -1,0 +1,269 @@
+.Destination__wrapper {
+  background: url("../../../public/assets/destination/background-destination-mobile.jpg")
+    no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  min-height: 100svh;
+}
+
+.Destination__container {
+  padding: 6.5rem 1.5rem 1.5rem 1.5rem;
+  width: 100%;
+  min-height: 100svh;
+
+  .Destination__subtitle {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: white;
+
+    .subtitle__num {
+      font-family: "Barlow Condensed Regular";
+      font-weight: bold;
+      letter-spacing: 2px;
+      opacity: 25%;
+    }
+
+    .subtitle__text {
+      font-family: "Bellefair Regular";
+    }
+  }
+
+  .Destination__img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+    height: 12.688rem;
+
+    img {
+      width: 9.375rem;
+      height: 9.375rem;
+    }
+  }
+
+  .Destination__btn--list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+
+    font-family: "Barlow Regular";
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    opacity: 100%;
+    color: rgb(137, 137, 189);
+    list-style: none;
+    cursor: pointer;
+
+    li {
+      cursor: pointer;
+      padding-bottom: 0.688rem; /* This sets the exact offset distance */
+      border-bottom: 3px solid transparent; /* Keeps the layout stable */
+      transition: all 0.3s ease;
+
+      /* Simple Hover State */
+      &:hover {
+        color: white;
+        border-bottom-color: rgba(255, 255, 255, 0.5);
+      }
+    }
+
+    .Destination__btn--active {
+      color: white;
+      border-bottom-color: var(--white);
+    }
+  }
+
+  .Destination__text--content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    .Destination__title {
+      font-family: "Bellefair Regular";
+      font-weight: 400;
+      font-size: 3.5rem;
+      text-transform: uppercase;
+      color: white;
+      margin-bottom: 1rem;
+    }
+
+    .Destination__description {
+      font-family: "Barlow Regular";
+      font-weight: 400;
+      font-size: 0.938rem;
+      line-height: 1.8;
+      color:rgb(137, 137, 189);
+
+      border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+      padding-bottom: 1.5rem;
+    }
+
+    .Destination__avg--content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+
+      .Destination__avg--distance,
+      .Destination__est--travel {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+
+      .avg__title {
+        font-family: "Barlow Condensed Regular";
+        font-weight: 400;
+        font-size: 0.875rem;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: rgb(137, 137, 189);
+      }
+
+      .avg__text {
+        font-family: "Bellefair Regular";
+        font-weight: 400;
+        font-size: 1.75rem;
+        text-transform: uppercase;
+        color:white;
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 48rem) {
+  .Destination__wrapper {
+    background: url("../../../public/assets/destination/background-destination-tablet.jpg")
+      no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .Destination__container {
+    padding: 9rem 2.5rem 2.5rem 2.5rem;
+
+    .Destination__subtitle {
+      font-size: 1.25rem;
+      justify-content: flex-start;
+    }
+
+    .Destination__img {
+      height: 24rem;
+
+      img {
+        width: 18.75rem;
+        height: 18.75rem;
+      }
+    }
+
+    .Destination__btn--list {
+      font-size: 1rem;
+    }
+
+    .Destination__text--content {
+      max-width: 32.125rem;
+      margin: 0 auto;
+
+      .Destination__title {
+        font-size: 5rem;
+      }
+
+      .Destination__description {
+        font-size: 1rem;
+      }
+
+      .Destination__avg--content {
+        flex-direction: row;
+        justify-content: space-around;
+        width: 100%;
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 64rem) {
+  .Destination__wrapper {
+    background: url("../../../public/assets/destination/background-destination-desktop.jpg")
+      no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .Destination__container {
+    padding: 10rem 0 2.5rem 0;
+    display: flex;
+    flex-direction: column;
+    max-width: 69.375rem;
+    width: 100%;
+
+    .Destination__subtitle {
+      font-size: 1.75rem;
+    }
+
+    .Destination__img {
+      display: flex;
+      justify-content: flex-start;
+      flex: 1;
+      margin-bottom: 0;
+
+      img {
+        width: 30rem;
+        height: auto;
+      }
+    }
+
+    .Destination__btn--list {
+      margin-bottom: 2.5rem;
+    }
+  }
+
+  .Destination__btn--wrapper {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .Destination__content--wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 49.5rem;
+    gap: 2rem;
+
+    .Destination__text--content {
+      align-items: flex-start;
+      text-align: left;
+      margin: 0;
+
+      .Destination__title {
+        font-size: 6rem;
+      }
+
+      .Destination__description {
+        font-size: 1.125rem;
+        padding-bottom: 2.5rem;
+      }
+
+      .Destination__avg--content {
+        margin-top: 2.5rem;
+        justify-content: flex-start;
+
+        .Destination__avg--distance,
+        .Destination__est--travel {
+          width: 13.156rem;
+        }
+      }
+    }
+  }
+}

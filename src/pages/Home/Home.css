@@ -1,0 +1,159 @@
+.HomePage__wrapper {
+  background: url("../../../public/assets/home/background-home-mobile.jpg")
+    no-repeat;
+  background-size: contain;
+  background-position: center;
+  width: 100%;
+  min-height: auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.HomePage__container {
+  max-width: 68.75rem;
+  width: 100%;
+  padding: 6.5rem 1.5rem 1.5rem 1.5rem;
+  gap: auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.HomePage__container,
+.HomePage__text--content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.HomePage__text--content {
+  flex: 1;
+  gap: 1.5rem;
+}
+
+.HomePage__btn--wrapper {
+  flex: 1;
+}
+
+.HomePage__subtitle {
+  color: white;
+  font-family: "Barlow Condensed Regular";
+  font-weight: 400;
+  font-size: 1rem;
+  letter-spacing: 2px;
+}
+
+.HomePage__title {
+  color: white;
+  font-family: "Bellefair Regular";
+  font-weight: 400;
+  font-size: 5rem;
+}
+
+.HomePage__paragraph {
+  color: rgb(137, 137, 189);
+  font-family: "Barlow Regular";
+  line-height: 1.8;
+  font-size: 0.938rem;
+}
+
+.HomePage__btn--wrapper {
+  /* Deploy this pls */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 23.875rem;
+}
+
+.HomePage__btn {
+  background: white;
+  color: rgb(137, 137, 189);
+  font-family: "Bellefair Regular";
+  font-weight: 400;
+  font-size: 1.125rem;
+  width: 9rem;
+  height: 9rem;
+  border-radius: 100%;
+  box-shadow: 0 0 0 0px rgba(255, 255, 255, 0);
+  transition: box-shadow 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.HomePage__btn:hover {
+  box-shadow: 0 0 0 88px rgba(255, 255, 255, 0.15);
+}
+
+@media only screen and (min-width: 48rem) {
+  .HomePage__wrapper {
+    background: url("../../../public/assets/home/background-home-tablet.jpg")
+      no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .HomePage__container {
+    padding: 12rem 2.5rem 8rem 2.5rem;
+    gap: 4rem;
+  }
+
+  .HomePage__title {
+    font-size: 9rem;
+  }
+
+  .HomePage__subtitle {
+    font-size: 1.75rem;
+  }
+
+  .HomePage__paragraph {
+    font-size: 1rem;
+  }
+
+  .HomePage__text--content,
+  .HomePage__btn--wrapper {
+    max-width: 32rem;
+  }
+
+  .HomePage__btn {
+    width: 17rem;
+    height: 17rem;
+    font-size: 2rem;
+  }
+}
+
+@media only screen and (min-width: 64rem) {
+  .HomePage__wrapper {
+    background: url("../../../public/assets/home/background-home-desktop.jpg")
+      no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .HomePage__container {
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-end;
+    min-height: 100svh;
+    padding: 12rem 0 8rem 0;
+  }
+
+  .HomePage__text--content {
+    align-items: flex-start;
+    text-align: left;
+    flex: 1;
+
+    .HomePage__paragraph {
+      font-size: 1.125rem;
+    }
+  }
+
+  .HomePage__btn--wrapper {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: flex-end;
+    height: 21.438rem;
+  }
+}
